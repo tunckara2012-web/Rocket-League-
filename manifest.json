@@ -1,0 +1,12 @@
+{
+  "name": "Rocket Arena 3D - Future League",
+  "short_name": "Rocket Arena",
+  "description": "3D araba futbolu oyunu",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#071426",
+  "theme_color": "#071326",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
