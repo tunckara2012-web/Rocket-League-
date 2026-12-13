@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#071326">
+  <link rel="manifest" href="%BASE_URL%manifest.json">
+  <link rel="icon" href="%BASE_URL%icon.svg" type="image/svg+xml">
+  <title>Rocket Arena 3D — Future</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="hud">
+    <div class="brand">ROCKET <span>ARENA</span><small> FUTURE LEAGUE</small></div>
+    <div class="scoreboard"><span class="blue">BLUE</span><strong id="score">0 : 0</strong><span class="orange">ORANGE</span></div>
+    <div class="status" id="status">KICKOFF • HAZIR</div>
+  </div>
+  <div id="toast"></div>
+  <div id="boost-meter"><span>TURBO</span><div><i id="boost-fill"></i></div></div>
+  <div id="controls">
+    <div class="steering">
+      <button data-control="left" aria-label="Sola dön">◀</button>
+      <button data-control="right" aria-label="Sağa dön">▶</button>
+    </div>
+    <div class="actions">
+      <button class="brake" data-control="brake">FREN</button>
+      <button class="jump" data-control="jump">ZIPLA</button>
+      <button class="boost" data-control="boost">BOOST</button>
+      <div class="pedals">
+        <button data-control="reverse">GERİ</button>
+        <button class="gas" data-control="gas">GAZ</button>
+      </div>
+    </div>
+  </div>
+  <div id="desktop-help">WASD / ok tuşları: sürüş · SPACE: zıpla · SHIFT: turbo</div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
